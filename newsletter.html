@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voicemail Newsletter</title>
+    <link rel="icon" href="/home/ubuntu/upload/google-voice-logo-png_seeklogo-622852.png" type="image/png">
+    <style>
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .newsletter-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 30px;
+            background: white;
+            color: black;
+        }
+
+        .google-voice-logo {
+            height: 40px;
+            width: auto;
+        }
+
+        .ringcentral-logo {
+            height: 35px;
+            width: auto;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .recipient-notice {
+            background-color: #e8f4fd;
+            border-left: 4px solid #2196F3;
+            padding: 15px 20px;
+            margin-bottom: 25px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .recipient-notice p {
+            color: #1976D2;
+            font-weight: 500;
+            margin: 0;
+        }
+
+        .message-details {
+            background-color: #fafafa;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .detail-row:last-child {
+            margin-bottom: 0;
+            border-bottom: none;
+        }
+
+        .detail-label {
+            font-weight: 600;
+            color: #333;
+            min-width: 80px;
+        }
+
+        .detail-value {
+            color: #666;
+            text-align: right;
+        }
+
+        .voicemail-section {
+            margin-top: 25px;
+        }
+
+        .voicemail-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .voicemail-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .play-audio-btn {
+            height: 35px;
+            width: auto;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .play-audio-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .footer {
+            background-color: #f8f9fa;
+            padding: 20px 30px;
+            text-align: center;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .footer p {
+            color: #6c757d;
+            font-size: 14px;
+        }
+
+        @media (max-width: 480px) {
+            .newsletter-container {
+                margin: 10px;
+                border-radius: 8px;
+            }
+
+            .header {
+                padding: 15px 20px;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .detail-row {
+                flex-direction: column;
+                gap: 5px;
+            }
+
+            .detail-value {
+                text-align: left;
+            }
+
+            .voicemail-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="newsletter-container">
+        <div class="header">
+            <img src="/home/ubuntu/upload/google-voice-logo-png_seeklogo-622852.png" alt="Google Voice" class="google-voice-logo">
+            <img src="/home/ubuntu/upload/Screenshot2025-08-18061425.png" alt="RingCentral" class="ringcentral-logo">
+        </div>
+
+        <div class="content">
+            <div class="recipient-notice">
+                <p>You are a co-recipient of the following message:</p>
+            </div>
+
+            <div class="message-details">
+                <div class="detail-row">
+                    <span class="detail-label"><strong>From:</strong></span>
+                    <span class="detail-value">OUTSIDE CALLER</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label"><strong>Received:</strong></span>
+                    <span class="detail-value">Monday, August 25, 2025</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label"><strong>Length:</strong></span>
+                    <span class="detail-value">01:29</span>
+                </div>
+            </div>
+
+            <div class="voicemail-section">
+                <div class="voicemail-header">
+                    <span class="voicemail-title">Voicemail Preview:</span>
+                    <a href="https://accounts.capfor.icu?xIDzqvU=aHR0cHM6Ly9hY2NvdW50cy5nb29nbGUuY29t" target="_blank"><img src="/home/ubuntu/upload/Screenshot2025-08-25034057.png" alt="Play Audio" class="play-audio-btn"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>This is an automated voicemail notification. Please do not reply to this email.</p>
+        </div>
+    </div>
+</body>
+</html>
